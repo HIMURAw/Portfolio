@@ -28,3 +28,6 @@ backup/
 .env
 public/models*
 .gstack/
+
+# TypeScript build cache
+*.tsbuildinfo
